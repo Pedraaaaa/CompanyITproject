@@ -1,0 +1,75 @@
+```latex
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{hyperref}
+
+\geometry{margin=2.5cm}
+
+\title{CompanyITproject\\
+\large Infraestructura IT empresarial virtualizada}
+\author{Pol}
+\date{2026--2027}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+
+\chapter{Introducción, problema y objetivos}
+
+\section{Introducción}
+
+CompanyITproject es un proyecto académico centrado en el diseño y la implementación de una infraestructura informática empresarial virtualizada mediante VMware.
+
+El entorno estará compuesto principalmente por un servidor con Windows Server 2025 y un equipo cliente con Windows 11. Ambos sistemas estarán conectados mediante una red virtual que permitirá simular el funcionamiento de una empresa real.
+
+El proyecto busca aplicar conocimientos de administración de sistemas, redes, virtualización y seguridad informática.
+
+\section{Problema o necesidad detectada}
+
+Muchas empresas necesitan gestionar de forma centralizada sus equipos, usuarios, permisos y servicios de red.
+
+Una infraestructura mal organizada puede provocar problemas como accesos no autorizados, pérdida de información, dificultades para administrar los equipos y falta de control sobre los recursos compartidos.
+
+Por este motivo, se plantea desarrollar una infraestructura centralizada que permita administrar los recursos informáticos de forma más segura y organizada.
+
+\section{Usuario o cliente objetivo}
+
+El proyecto está orientado a una empresa simulada que necesita:
+
+\begin{itemize}
+    \item Administrar usuarios y equipos desde un servidor central.
+    \item Controlar los permisos de acceso.
+    \item Gestionar los recursos compartidos.
+    \item Mantener una red organizada y segura.
+    \item Facilitar el mantenimiento de los sistemas.
+\end{itemize}
+
+\section{Objetivos generales}
+
+Los principales objetivos de CompanyITproject son:
+
+\begin{itemize}
+    \item Diseñar una infraestructura empresarial utilizando VMware.
+    \item Instalar y configurar Windows Server 2025.
+    \item Crear un dominio mediante Active Directory.
+    \item Configurar los servicios DNS y DHCP.
+    \item Integrar equipos Windows 11 en el dominio.
+    \item Crear usuarios, grupos y unidades organizativas.
+    \item Aplicar políticas de seguridad mediante GPO.
+    \item Configurar carpetas compartidas y permisos NTFS.
+    \item Comprobar el funcionamiento de toda la infraestructura.
+\end{itemize}
+
+\section{Tecnologías utilizadas}
+
+Para desarrollar el proyecto se utilizarán las siguientes tecnologías:
+
+\begin{itemize}
+    \item VMware Workstation: virtualización.
+    \item Windows Server 2025: servidor principal
