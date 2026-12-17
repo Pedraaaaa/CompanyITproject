@@ -1,0 +1,26 @@
+# Roles y Definition of Done
+
+## Responsable del proyecto
+
+**Pol**
+
+Responsable de todas las áreas del proyecto:
+
+- Coordinación y planificación.
+- Administración de sistemas.
+- Configuración de VMware y máquinas virtuales.
+- Administración de Windows Server 2025 y Windows 11.
+- Configuración de redes y servicios.
+- Seguridad informática.
+- Documentación técnica y pruebas.
+
+## Definition of Done
+
+Una tarea se considerará terminada cuando:
+
+- Se haya realizado correctamente.
+- La configuración funcione como se esperaba.
+- Se hayan realizado las pruebas necesarias.
+- Se haya documentado el resultado.
+- Los cambios estén guardados en GitHub.
+
