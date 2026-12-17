@@ -47,7 +47,7 @@ El proyecto se desarrollará mediante sprints, documentando las tareas, configur
 
 ## Autor
 
-**Pol**  
+**Aleix**  
 Proyecto académico ASIX1.
 
 ## Estado
