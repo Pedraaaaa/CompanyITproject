@@ -11,7 +11,7 @@
 
 \title{CompanyITproject\\
 \large Infraestructura IT empresarial virtualizada}
-\author{Pol}
+\author{Aleix}
 \date{2026--2027}
 
 \begin{document}
